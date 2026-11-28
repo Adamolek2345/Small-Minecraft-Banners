@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "shortwallbanners",
+  "version": "${version}",
+  "name": "Short Wall Banners",
+  "description": "Wall-mounted banners are only 1 block tall. Standing banners, banner items and shields are unchanged.",
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "shortwallbanners.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

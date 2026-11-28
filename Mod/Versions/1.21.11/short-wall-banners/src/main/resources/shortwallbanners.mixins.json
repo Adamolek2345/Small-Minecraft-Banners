@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.shortwallbanners.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BannerBlockEntityRendererMixin",
+    "BannerFlagBlockModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
