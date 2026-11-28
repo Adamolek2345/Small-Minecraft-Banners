@@ -43,6 +43,7 @@ sudo apt install gradlew
 ```bash
 sudo pacman -S gradlew
 ```
+To do this, you also need java 21, so make sure to install it, or update it if needed.
 
 # Contributing:
 To contribute to the project, you can report issues if you find any.
