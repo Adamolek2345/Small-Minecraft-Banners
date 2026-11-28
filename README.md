@@ -3,3 +3,6 @@
 
 # Small Minecraft Banners Minecraft Mod
 In this repository, I will be developping a minecraft mod that reduces the size of banners attached to walls, to prevent them getting in your face if it annoys you, while you are building traps.
+I am making this simple mod to enchance minecraft gameplay while keeping it simple, and hopefully help fellow trappers.
+
+i[Image](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/400453587292250e6d8532f682e2ac19f63416b9/GithubResources/githubPhotos/2026-11-28_11.20.47.png)
