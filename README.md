@@ -1,2 +1,5 @@
+![Badge](https://img.shields.io/badge/github-repo-purple?logo=github) ![badge](https://img.shields.io/badge/Open-Source-green) ![Badge](https://img.shields.io/badge/Contributors-Welcome-pink) ![Badge](https://img.shields.io/badge/Contributors%3A-2-red)
+
+
 # Small-Minecraft-Banners
 In this repository, I will be developping a minecraft mod that reduces the size of banners attached to walls, to prevent them getting in your face if it annoys you, while you are building traps.
