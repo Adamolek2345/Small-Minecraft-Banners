@@ -1,0 +1,1 @@
+This is the 26.3 fabric version of this mod. Simply download the .jar file, or build it yourself.
