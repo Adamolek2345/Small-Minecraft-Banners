@@ -7,3 +7,7 @@ I am making this simple mod to enchance minecraft gameplay while keeping it simp
 
 ![Image](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/400453587292250e6d8532f682e2ac19f63416b9/GithubResources/githubPhotos/2026-11-28_11.20.47.png)
 
+
+# How to install the mod ?
+To install the mod, simply download the latest mod file below, and drag it to your mods folder. If you don't see the right one for your version, you can find it at the bottom of this page.
+
