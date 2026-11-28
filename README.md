@@ -11,3 +11,4 @@ I am making this simple mod to enchance minecraft gameplay while keeping it simp
 # How to install the mod ?
 To install the mod, simply download the latest mod file below, and drag it to your mods folder. If you don't see the right one for your version, you can find it at the bottom of this page.
 
+[Download 1.21.11](Mod/Versions/1.21.11/short-wall-banners-1.0.0.jar)
