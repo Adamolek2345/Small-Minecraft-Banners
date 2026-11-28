@@ -18,7 +18,7 @@ To install the mod, simply download the latest mod file below, and drag it to yo
 This mod "squishes" the banner on the vertical axis. It makes it so if a banner is attached to a wall, it's size shrinks to only one block instead of 2.
 
 -Here is an image of all banner colors:
-![BannerColors]()
+![BannerColors](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/ff44ed67ad779882f8dd6a869e44cbd882752476/GithubResources/githubPhotos/2026-11-28_12.31.12.png)
 
 
 Although it makes modifications to the banners, the mod works flawlessly with banner patterns, with minimal differences.
