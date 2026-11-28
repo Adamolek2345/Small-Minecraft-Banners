@@ -1,0 +1,5 @@
+#Info about mod loader:
+
+All of the mod files and .jar files will be available in Small-Minecraft-Banners/Mod/Versions, or you can get them directly from the Releases.
+
+All of the mods are made for the Fabric mod loader. You can install it on https://fabricmc.net. 
