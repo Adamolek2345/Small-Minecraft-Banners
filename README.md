@@ -9,6 +9,25 @@ I am making this simple mod to enchance minecraft gameplay while keeping it simp
 
 
 # How to install the mod ?
-To install the mod, simply download the latest mod file below, and drag it to your mods folder. If you don't see the right one for your version, you can find it at the bottom of this page.
+To install the mod, simply download the latest mod file below, and drag it to your mods folder. If you don't see the right one for your version, check releases for it.
 
 [Download 1.21.11](https://github.com/Adamolek2345/Small-Minecraft-Banners/releases/download/Version1.0/short-wall-banners-1.0.0.jar)
+
+# Additional Photos and Infos:
+
+This mod "squishes" the banner on the vertical axis. It makes it so if a banner is attached to a wall, it's size shrinks to only one block instead of 2.
+
+-Here is an image of all banner colors:
+![BannerColors]()
+
+
+Although it makes modifications to the banners, the mod works flawlessly with banner patterns, with minimal differences.
+
+-Here is an image of different patterns:
+![BannerColors](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/868ba258697cb6b2edf29806cc03f978890f4b44/GithubResources/githubPhotos/2026-11-28_11.23.48.png)
+
+Moreover, the mod keeps the "classic" banner textures on shields, making them look the same as without the mod.
+
+-Here is an image with banners on shields:
+![Shields](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/868ba258697cb6b2edf29806cc03f978890f4b44/GithubResources/githubPhotos/2026-11-28_11.33.16.png)
+
