@@ -1,4 +1,4 @@
-![Badge](https://img.shields.io/badge/github-repo-purple?logo=github) ![badge](https://img.shields.io/badge/Open-Source-green) ![Badge](https://img.shields.io/badge/Contributors-Welcome-pink) ![Badge](https://img.shields.io/badge/Contributors%3A-2-red)
+![Badge](https://img.shields.io/badge/github-repo-purple?logo=github) ![badge](https://img.shields.io/badge/Open-Source-green) ![Badge](https://img.shields.io/badge/Contributors-Welcome-pink) ![Badge](https://img.shields.io/badge/Contributors%3A-2-red) ![Badge](https://img.shields.io/badge/fabric-grey) ![Badge](https://img.shields.io/badge/minecraft-java-orange)
 
 
 # Small Minecraft Banners Minecraft Mod
