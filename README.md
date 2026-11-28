@@ -24,7 +24,7 @@ This mod "squishes" the banner on the vertical axis. It makes it so if a banner 
 Although it makes modifications to the banners, the mod works flawlessly with banner patterns, with minimal differences.
 
 -Here is an image of different patterns:
-![BannerColors](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/868ba258697cb6b2edf29806cc03f978890f4b44/GithubResources/githubPhotos/2026-11-28_11.23.48.png)
+![Banners](https://github.com/Adamolek2345/Small-Minecraft-Banners/blob/868ba258697cb6b2edf29806cc03f978890f4b44/GithubResources/githubPhotos/2026-11-28_11.23.48.png)
 
 Moreover, the mod keeps the "classic" banner textures on shields, making them look the same as without the mod.
 
