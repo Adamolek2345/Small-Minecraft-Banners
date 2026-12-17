@@ -1,2 +1,1 @@
-This is the 26.x fabric version of this mod. Simply download the .jar file, or build it yourself.
-This version was made for 26.1, 26.2 and 26.3.
+In this directory you can find all of the 26.x version of the mod. For the moment, the available versions are 26.1.2 and 26.3.
